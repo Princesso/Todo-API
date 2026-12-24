@@ -6,14 +6,14 @@
     "start": "node ./bin/www"
   },
   "dependencies": {
-    "cookie-parser": "~1.4.3",
-    "debug": "~2.6.9",
-    "express": "~4.16.0",
-    "hbs": "~4.0.1",
-    "http-errors": "~1.6.2",
-    "joi": "^14.0.1",
-    "knex": "^0.15.2",
-    "morgan": "~1.9.0",
-    "pg": "^7.5.0"
+    "cookie-parser": "^1.4.7",
+    "debug": "^4.4.3",
+    "express": "^4.22.3",
+    "hbs": "^4.4.0",
+    "http-errors": "^2.0.1",
+    "joi": "^17.13.9",
+    "knex": "^3.3.0",
+    "morgan": "^1.12.1",
+    "pg": "^8.23.1"
   }
 }
