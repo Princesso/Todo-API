@@ -7,7 +7,7 @@
     "migrate": "knex migrate:latest",
     "rollback": "knex migrate:rollback",
     "seed": "knex seed:run",
-    "test": "node --test test/"
+    "test": "node --test"
   },
   "dependencies": {
     "cookie-parser": "^1.4.7",
