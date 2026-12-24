@@ -20,7 +20,7 @@ router.get('/new', function(req, res) {
        res.render('new');
 });
 
-const schema=Joi.object.keys({
+const schema=Joi.object({
   
 })
 
