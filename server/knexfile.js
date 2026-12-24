@@ -4,7 +4,7 @@ module.exports = {
 
   development: {
     client: 'postgresql',
-    connection: 'postgres://localhost/todo',
+    connection: process.env.DATABASE_URL || 'postgres://localhost/todo',
     // migrations: {
     //   tableName: 'knex_migrations'
     // }

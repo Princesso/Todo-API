@@ -1,15 +1,24 @@
-<form class="form " action="/todo" method="=post"> 
+{{#if errors}}
+<div class="alert alert-danger">
+  <ul>
+    {{#each errors}}
+    <li>{{this}}</li>
+    {{/each}}
+  </ul>
+</div>
+{{/if}}
+<form class="form" action="/todo/new" method="post">
   <div class="form-group">
     <label for="title">Title</label>
-    <input type="text" class="form-control" placeholder="Enter todo title" id="title"/>
+    <input type="text" class="form-control" name="title" placeholder="Enter todo title" id="title" value="{{values.title}}" required/>
   </div>
   <div class="form-group">
-    <label for="decsription">Description</label>
-    <textarea type="text" class="form-control" placeholder="Enter todo title" id="title"></textarea>
+    <label for="description">Description</label>
+    <textarea class="form-control" name="description" placeholder="Enter todo description" id="description">{{values.description}}</textarea>
   </div>
   <div class="form-group">
-    <label for="priority"> Priority</label>
-    <select class="form-control">
+    <label for="priority">Priority</label>
+    <select class="form-control" name="priority" id="priority">
       <option>1</option>
       <option>2</option>
       <option>3</option>
